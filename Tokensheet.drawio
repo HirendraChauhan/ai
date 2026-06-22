@@ -1,0 +1,161 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="yV2-SbNm3fCBpGUNmo7A">
+    <mxGraphModel dx="1204" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="430" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AI Gateway" vertex="1">
+          <mxGeometry height="90" width="120" x="800" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-3" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="790" y="420" as="sourcePoint" />
+            <mxPoint x="580" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-4" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;AI Gateway&lt;/h1&gt;&lt;p&gt;Acts as proxy, intercepts the AI request authenticates, check role and on the basis of role, call different tracking service and &amp;nbsp;and calling the corresponding AI model. Check what is the model that user is looking for and call the underlying AI apis on the basis of the model&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;In response of the model call Gateway retrieves the token usage and user queries response.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="380" width="180" x="780" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AI Model call" vertex="1">
+          <mxGeometry height="60" width="120" x="1040" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-6" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1000" y="420" as="sourcePoint" />
+            <mxPoint x="1050" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-30;" value="Call chosen AI model" vertex="1">
+          <mxGeometry height="30" width="60" x="910" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-10" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;AI Request&lt;br&gt;&lt;/h1&gt;&lt;div&gt;Request field containing&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;User token (containing Aid and role)&lt;/div&gt;&lt;div&gt;Model&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="530" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Token issuer" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.425;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="-uwEdyOXDKBFW2SPSbrk-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="400" as="sourcePoint" />
+            <mxPoint x="450" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Token request" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-14" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-11" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="570" as="sourcePoint" />
+            <mxPoint x="430" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Token Response" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-16" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-5" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="450" as="sourcePoint" />
+            <mxPoint x="923" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-17" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;AI Tokens Usage Saving Flow&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="120" width="890" x="330" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-30;" value="AI model response" vertex="1">
+          <mxGeometry height="40" width="50" x="970" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Async processing for saving model usage" vertex="1">
+          <mxGeometry height="60" width="120" x="1030" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-22" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="450" as="sourcePoint" />
+            <mxPoint x="1030" y="388" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-25" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="1270" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-26" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-21" style="endArrow=classic;html=1;rounded=0;entryX=-0.017;entryY=0.588;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="-uwEdyOXDKBFW2SPSbrk-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="450" as="sourcePoint" />
+            <mxPoint x="790" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Save token usage" vertex="1">
+          <mxGeometry height="30" width="60" x="1180" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Run jobs to calculate monthly, weekly and daily usage" vertex="1">
+          <mxGeometry height="60" width="120" x="1240" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-29" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-28" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="-uwEdyOXDKBFW2SPSbrk-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="450" as="sourcePoint" />
+            <mxPoint x="790" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-30" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Reporting Generation or View flow&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="120" width="1090" x="300" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="API Gateway" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-34" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="-uwEdyOXDKBFW2SPSbrk-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="1060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-32" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="480" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-33" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-32" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="870" y="710" as="sourcePoint" />
+            <mxPoint x="920" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Token Issuer" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="-uwEdyOXDKBFW2SPSbrk-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="1028" as="sourcePoint" />
+            <mxPoint x="550" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User request with role" vertex="1">
+          <mxGeometry height="30" width="60" x="590" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-38" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="validated and calls the required aPI as per users request." vertex="1">
+          <mxGeometry height="120" width="180" x="780" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-45" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Token usage view service" vertex="1">
+          <mxGeometry height="60" width="120" x="1120" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-40" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-31" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="910" as="sourcePoint" />
+            <mxPoint x="1116" y="895" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-44" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="-uwEdyOXDKBFW2SPSbrk-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-41" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+          <mxGeometry height="80" width="50" x="1380" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="-uwEdyOXDKBFW2SPSbrk-42" edge="1" parent="1" source="-uwEdyOXDKBFW2SPSbrk-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="895" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
